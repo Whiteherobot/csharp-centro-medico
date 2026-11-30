@@ -106,3 +106,7 @@ Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot))
 Créditos de la fuente y los iconos en [docs/CREDITOS.md](docs/CREDITOS.md).
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
